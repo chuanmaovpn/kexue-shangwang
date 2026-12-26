@@ -1,13 +1,13 @@
 # 科学上网教程：安卓、iPhone、Windows 电脑各 4 步（新手版）
 
-> 这份教程由 [船锚VPN](https://getchuanmao.com) 团队维护，步骤以我们自己做的船锚为例：不用找节点、不用导订阅，装一个 App，点一下连接。
+> 这份教程由 [船锚VPN](https://getchuanmao.com/?from=github-zh-kexue-shangwang) 团队维护，步骤以我们自己做的船锚为例：不用找节点、不用导订阅，装一个 App，点一下连接。
 
 「科学上网」就是翻墙：打开谷歌、YouTube 这些在国内直接打不开的网站和 App。三个平台的做法放在一张表里，照着自己的设备那一列做，几分钟就好。
 
 ## 开始之前
 
 - 注册要收邮件验证码，先备好常用邮箱。
-- 安装包只认官网：<https://getchuanmao.com>。
+- 安装包只认官网：[getchuanmao.com](https://getchuanmao.com/?from=github-zh-kexue-shangwang)。
 - 设备时间不准会连不上，先对一下。
 
 ## 三个平台，一张表
@@ -46,9 +46,9 @@
 
 ## 连不上、很慢
 
-- [VPN 连不上、很慢、晚上卡怎么办](https://getchuanmao.com/guide-vpn-not-working.html)
-- [VPN 老是自动断开怎么办](https://getchuanmao.com/guide-keeps-disconnecting.html)
-- [安卓手机装不上 VPN 怎么办](https://getchuanmao.com/guide-android-install-fail.html)
+- [VPN 连不上、很慢、晚上卡怎么办](https://getchuanmao.com/guide-vpn-not-working.html?from=github-zh-kexue-shangwang)
+- [VPN 老是自动断开怎么办](https://getchuanmao.com/guide-keeps-disconnecting.html?from=github-zh-kexue-shangwang)
+- [安卓手机装不上 VPN 怎么办](https://getchuanmao.com/guide-android-install-fail.html?from=github-zh-kexue-shangwang)
 
 ## 常见问题
 
@@ -56,4 +56,4 @@
 
 **一个账号能在几台设备上用？** 会员可以 3 台同时在线，手机、电脑都算。
 
-**更详细的教程在哪？** [三个平台的完整版教程](https://github.com/chuanmaovpn/chuanmao-vpn/blob/main/翻墙教程.md)，或者官网的 [全部使用指南](https://getchuanmao.com/guide.html)。
+**更详细的教程在哪？** [三个平台的完整版教程](https://github.com/chuanmaovpn/chuanmao-vpn/blob/main/翻墙教程.md)，或者官网的 [全部使用指南](https://getchuanmao.com/guide.html?from=github-zh-kexue-shangwang)。
